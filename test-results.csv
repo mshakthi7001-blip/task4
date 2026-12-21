@@ -1,0 +1,6 @@
+test_id,test_case,input_value,threshold,expected_result,observed_result,read_result,message,test_result
+T01,Normal sensor reading,25,30,NORMAL,NORMAL,READ_OK,Reading within threshold,PASS
+T02,Missing sensor value,,30,INVALID,INVALID,READ_FAILED,Missing fields: value,PASS
+T03,Out-of-range reading,50,30,ALERT,ALERT,READ_OK,Threshold exceeded,PASS
+T04,Negative sensor reading,-5,30,INVALID,INVALID,READ_FAILED,Negative reading or threshold,PASS
+T05,Non-numeric sensor reading,abc,30,INVALID,INVALID,READ_FAILED,Non-numeric input,PASS

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,VALID,VALID,PASS,Observed: VALID. Reason: No errors
+T02,Missing or empty input,INVALID,INVALID,PASS,Observed: INVALID. Reason: sample_id is missing
+T03,Constraint violation - nonnumeric value,INVALID,INVALID,PASS,Observed: INVALID. Reason: value is not numeric
